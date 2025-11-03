@@ -1,6 +1,6 @@
-package com.blogpessoal.login_service.repository;
+package blogpessoal.login_service.repository;
 
-import com.blogpessoal.login_service.entity.User;
+import blogpessoal.login_service.entity.User;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 import java.util.Optional;

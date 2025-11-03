@@ -1,8 +1,8 @@
-package com.blogpessoal.login_service.controller;
+package blogpessoal.login_service.controller;
 
-import com.blogpessoal.login_service.entity.User;
-import com.blogpessoal.login_service.security.JwtUtil;
-import com.blogpessoal.login_service.service.UserService;
+import blogpessoal.login_service.entity.User;
+import blogpessoal.login_service.security.JwtUtil;
+import blogpessoal.login_service.service.UserService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;

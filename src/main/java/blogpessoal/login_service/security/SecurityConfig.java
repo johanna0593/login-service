@@ -1,4 +1,4 @@
-package com.blogpessoal.login_service.security;
+package blogpessoal.login_service.security;
 
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;

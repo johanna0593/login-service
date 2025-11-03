@@ -1,4 +1,4 @@
-package com.blogpessoal.login_service.security;
+package blogpessoal.login_service.security;
 
 import io.jsonwebtoken.*;
 import org.springframework.beans.factory.annotation.Value;

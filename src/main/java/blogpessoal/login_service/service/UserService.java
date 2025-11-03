@@ -1,7 +1,7 @@
-package com.blogpessoal.login_service.service;
+package blogpessoal.login_service.service;
 
-import com.blogpessoal.login_service.entity.User;
-import com.blogpessoal.login_service.repository.UserRepository;
+import blogpessoal.login_service.entity.User;
+import blogpessoal.login_service.repository.UserRepository;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.stereotype.Service;
